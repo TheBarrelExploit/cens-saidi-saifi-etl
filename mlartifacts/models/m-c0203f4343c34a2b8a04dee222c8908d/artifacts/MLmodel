@@ -1,0 +1,27 @@
+artifact_path: file:///c:/Users/Andres%20Ramos/Documents/especializacion_tesis/mlartifacts/models/m-c0203f4343c34a2b8a04dee222c8908d/artifacts
+flavors:
+  lightgbm:
+    code: null
+    data: model.lgb
+    lgb_version: 4.7.0
+    model_class: lightgbm.basic.Booster
+    serialization_format: skops
+    skops_trusted_types:
+    - collections.OrderedDict
+    - lightgbm.sklearn.LGBMClassifier
+    - lightgbm.sklearn.LGBMRegressor
+    - lightgbm.basic.Booster
+  python_function:
+    data: model.lgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.lightgbm
+    python_version: 3.13.11
+mlflow_version: 3.14.0
+model_id: m-c0203f4343c34a2b8a04dee222c8908d
+model_size_bytes: 60505
+model_uuid: m-c0203f4343c34a2b8a04dee222c8908d
+prompts: null
+run_id: 12e31eb604db4716a4e861c07c02acc5
+utc_time_created: '2026-07-20 00:22:08.132566'
